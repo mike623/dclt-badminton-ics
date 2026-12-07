@@ -5,4 +5,224 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DCLT Badminton & Squash Availability
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:19e00daa9b75bd18@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T080000Z
+DTEND:20261207T085959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T08%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 19e00daa9b75bd18\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T08%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f998eb331ee6a663@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T090000Z
+DTEND:20261207T095959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD1?activityDate=2026-12-07T09%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: f998eb331ee6a663\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD1?activityDate=2026-12-07T09%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:41d3a51139b26f0f@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T100000Z
+DTEND:20261207T105959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 1\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-07T10%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 41d3a51139b26f0f\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-07T10%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:825324b23e63697a@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T130000Z
+DTEND:20261207T135959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T13%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 825324b23e63697a\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T13%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d4cd77349900ae97@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T140000Z
+DTEND:20261207T145959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T14%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d4cd77349900ae97\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T14%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5f560518f145ed5c@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T150000Z
+DTEND:20261207T155959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T15%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5f560518f145ed5c\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T15%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2a50f28e02dc6f53@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T160000Z
+DTEND:20261207T165959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T16%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 2a50f28e02dc6f53\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T16%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c7564ee98ce91b61@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T170000Z
+DTEND:20261207T175959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T17%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: c7564ee98ce91b61\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T17%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7eb0919974873397@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261207T210000Z
+DTEND:20261207T215959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T21%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 7eb0919974873397\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-07T21%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:698cfd565550ddf3@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T080000Z
+DTEND:20261208T085959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T08%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 698cfd565550ddf3\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T08%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa45dfc897c1ae9@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T090000Z
+DTEND:20261208T095959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T09%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: dfa45dfc897c1ae9\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T09%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e17fa101cb990f4d@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T100000Z
+DTEND:20261208T105959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T10%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: e17fa101cb990f4d\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T10%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5908dab1e649eac7@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T110000Z
+DTEND:20261208T115959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T11%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5908dab1e649eac7\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T11%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0f9e12bfa555373c@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T120000Z
+DTEND:20261208T125959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T12%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 0f9e12bfa555373c\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T12%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6967cea9075ad300@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T140000Z
+DTEND:20261208T145959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T14%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 6967cea9075ad300\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T14%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fdb73ad4ab92797c@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T150000Z
+DTEND:20261208T155959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T15%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: fdb73ad4ab92797c\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T15%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:31f58701e854714f@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T160000Z
+DTEND:20261208T165959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T16%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 31f58701e854714f\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T16%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f687114867acd020@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T170000Z
+DTEND:20261208T175959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T17%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: f687114867acd020\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-08T17%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e35674962cc0d1e0@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T180000Z
+DTEND:20261208T185959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD2?activityDate=2026-12-08T18%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: e35674962cc0d1e0\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD2?activityDate=2026-12-08T18%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b397469cc3a8d274@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T190000Z
+DTEND:20261208T195959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD2?activityDate=2026-12-08T19%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b397469cc3a8d274\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD2?activityDate=2026-12-08T19%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:903acafde2869597@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T200000Z
+DTEND:20261208T205959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 3\, Court 4\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T20%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 903acafde2869597\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T20%3A00%3A00.000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1b422a5bee026afa@dclt-badminton-n8n-poc.local
+DTSTAMP:20261207T063258Z
+DTSTART:20261208T210000Z
+DTEND:20261208T215959Z
+SUMMARY:Dearne Valley Leisure Badminton
+LOCATION:Dearne Valley Leisure
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T21%3A00%3A00.000Z\nChecked: 2026-12-07T06:32:50.274614+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 1b422a5bee026afa\nNote: API availability only\; final booking/pricing not verified.
+URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-08T21%3A00%3A00.000Z
+END:VEVENT
 END:VCALENDAR
