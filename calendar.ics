@@ -6,603 +6,583 @@ METHOD:PUBLISH
 X-WR-CALNAME:DCLT Badminton & Squash Availability
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:b27fdb36c183e1f8@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
-DTSTART:20261215T080000Z
-DTEND:20261215T085959Z
-SUMMARY:Dearne Valley Leisure Badminton
-LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T08%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b27fdb36c183e1f8\nNote: API availability only\; final booking/pricing not verified.
-URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T08%3A00%3A00.000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:06c07aec0fb95440@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
-DTSTART:20261215T080000Z
-DTEND:20261215T085959Z
-SUMMARY:The Dome Badminton
-LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T08%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 06c07aec0fb95440\nNote: API availability only\; final booking/pricing not verified.
-URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T08%3A00%3A00.000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:3bde6adc88c95265@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T081500Z
 DTEND:20261215T085459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T08%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3bde6adc88c95265\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T08%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3bde6adc88c95265\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T08%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2d56f49a04c50446@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T090000Z
 DTEND:20261215T095959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T09%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 2d56f49a04c50446\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T09%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 2d56f49a04c50446\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T09%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8bdbc6d07986e1f1@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T090000Z
 DTEND:20261215T095959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T09%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 8bdbc6d07986e1f1\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T09%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 8bdbc6d07986e1f1\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T09%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d270659a68ae4da6@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T091500Z
 DTEND:20261215T095459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T09%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d270659a68ae4da6\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T09%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d270659a68ae4da6\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T09%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5a29fdbdee434347@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T100000Z
 DTEND:20261215T105959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T10%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5a29fdbdee434347\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T10%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5a29fdbdee434347\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T10%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:01fe7cc161e2ee15@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T100000Z
 DTEND:20261215T105959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD4?activityDate=2026-12-15T10%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 01fe7cc161e2ee15\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD4?activityDate=2026-12-15T10%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 01fe7cc161e2ee15\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD4?activityDate=2026-12-15T10%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7ce8407109a87212@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T101500Z
 DTEND:20261215T105459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T10%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 7ce8407109a87212\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T10%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 7ce8407109a87212\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T10%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6e8289d4b2c52619@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T110000Z
 DTEND:20261215T115959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T11%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 6e8289d4b2c52619\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T11%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 6e8289d4b2c52619\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T11%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7cafb8e2ffe7ac42@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T110000Z
 DTEND:20261215T115959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T11%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 7cafb8e2ffe7ac42\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T11%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 7cafb8e2ffe7ac42\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T11%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0504220f2a859ea@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T111500Z
 DTEND:20261215T115459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T11%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d0504220f2a859ea\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T11%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d0504220f2a859ea\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T11%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:193f5eabe17ced9b@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T120000Z
 DTEND:20261215T125959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T12%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 193f5eabe17ced9b\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T12%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 193f5eabe17ced9b\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T12%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:470eba2589def2c3@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T120000Z
 DTEND:20261215T125959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T12%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 470eba2589def2c3\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T12%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 470eba2589def2c3\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T12%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3e32e28bc2cc0c2a@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T121500Z
 DTEND:20261215T125459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T12%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3e32e28bc2cc0c2a\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T12%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3e32e28bc2cc0c2a\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T12%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ba8c5d8de8d4f377@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T130000Z
 DTEND:20261215T135959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T13%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: ba8c5d8de8d4f377\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T13%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: ba8c5d8de8d4f377\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T13%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:decc56cde029af59@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T131500Z
 DTEND:20261215T135459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T13%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: decc56cde029af59\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T13%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: decc56cde029af59\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T13%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e3bd992afb9251@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T140000Z
 DTEND:20261215T145959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T14%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a4e3bd992afb9251\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T14%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a4e3bd992afb9251\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T14%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:30842fa5f6742e87@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T140000Z
 DTEND:20261215T145959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T14%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 30842fa5f6742e87\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T14%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 30842fa5f6742e87\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T14%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1b6c57c7ef004249@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T141500Z
 DTEND:20261215T145459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T14%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 1b6c57c7ef004249\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T14%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 1b6c57c7ef004249\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T14%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d93112f8ced324fb@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T150000Z
 DTEND:20261215T155959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T15%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d93112f8ced324fb\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T15%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d93112f8ced324fb\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T15%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d0954c7d2bdb8c48@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T150000Z
 DTEND:20261215T155959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T15%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d0954c7d2bdb8c48\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T15%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d0954c7d2bdb8c48\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T15%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6e1c3a9f22dca9@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T151500Z
 DTEND:20261215T155459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T15%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: ea6e1c3a9f22dca9\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T15%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: ea6e1c3a9f22dca9\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T15%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:105c84ee12388a98@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T160000Z
 DTEND:20261215T165959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T16%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 105c84ee12388a98\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T16%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 105c84ee12388a98\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-15T16%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cf59fff98eb24a10@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T160000Z
 DTEND:20261215T165959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T16%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: cf59fff98eb24a10\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T16%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: cf59fff98eb24a10\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T16%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd388ab04fbc360@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T161500Z
 DTEND:20261215T165459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT2?activityDate=2026-12-15T16%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: bbd388ab04fbc360\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT2?activityDate=2026-12-15T16%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: bbd388ab04fbc360\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUASCT2?activityDate=2026-12-15T16%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5baf7a16723d564f@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T170000Z
 DTEND:20261215T175959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T17%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5baf7a16723d564f\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T17%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5baf7a16723d564f\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-15T17%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d5644d9c9393af7f@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T170000Z
 DTEND:20261215T175959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T17%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d5644d9c9393af7f\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 10\, Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T17%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d5644d9c9393af7f\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD1?activityDate=2026-12-15T17%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:dc85fa3fd25befc7@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T171500Z
 DTEND:20261215T175459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T17%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: dc85fa3fd25befc7\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T17%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: dc85fa3fd25befc7\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T17%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8e4b2c51c4169010@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T180000Z
 DTEND:20261215T185959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 11\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T18%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 8e4b2c51c4169010\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 11\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T18%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 8e4b2c51c4169010\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T18%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:08aa5edc9f00ca17@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T181500Z
 DTEND:20261215T185459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-15T18%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 08aa5edc9f00ca17\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-15T18%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 08aa5edc9f00ca17\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-15T18%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2e4d5048eec9a880@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T191500Z
 DTEND:20261215T195459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T19%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 2e4d5048eec9a880\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T19%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 2e4d5048eec9a880\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T19%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b0c63c0a0547e279@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T200000Z
 DTEND:20261215T205959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD3?activityDate=2026-12-15T20%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b0c63c0a0547e279\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD3?activityDate=2026-12-15T20%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b0c63c0a0547e279\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD3?activityDate=2026-12-15T20%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:3be270e6f6d26358@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T200000Z
 DTEND:20261215T205959Z
 SUMMARY:The Dome Badminton
 LOCATION:The Dome
-DESCRIPTION:Courts: Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T20%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3be270e6f6d26358\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Main Hall C Court 11\, Main Hall C Court 12\nBooking: https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T20%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 3be270e6f6d26358\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/BAD3?activityDate=2026-12-15T20%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:29a9b2a55dc511c3@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T201500Z
 DTEND:20261215T205459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T20%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 29a9b2a55dc511c3\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T20%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 29a9b2a55dc511c3\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T20%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:0ed136935788b501@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261215T211500Z
 DTEND:20261215T215459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T21%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 0ed136935788b501\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T21%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 0ed136935788b501\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-15T21%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:92c3850c1ebfbf72@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T071500Z
 DTEND:20261216T075459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T07%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 92c3850c1ebfbf72\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T07%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 92c3850c1ebfbf72\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T07%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b24fc1cd4ab0c708@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T080000Z
 DTEND:20261216T085959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T08%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b24fc1cd4ab0c708\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T08%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b24fc1cd4ab0c708\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T08%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:423d7b156f5b3a95@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T081500Z
 DTEND:20261216T085459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T08%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 423d7b156f5b3a95\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T08%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 423d7b156f5b3a95\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T08%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:aa71b46b8adcbfca@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T090000Z
 DTEND:20261216T095959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 3\, Court 4\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T09%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: aa71b46b8adcbfca\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 3\, Court 4\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T09%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: aa71b46b8adcbfca\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T09%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bb97f5de2aa3c09a@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T091500Z
 DTEND:20261216T095459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T09%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: bb97f5de2aa3c09a\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T09%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: bb97f5de2aa3c09a\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T09%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:039ed53870d9e071@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T100000Z
 DTEND:20261216T105959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 3\, Court 4\, Court 1\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T10%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 039ed53870d9e071\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 3\, Court 4\, Court 1\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T10%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 039ed53870d9e071\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5A?activityDate=2026-12-16T10%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b71520037de0d4e3@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T101500Z
 DTEND:20261216T105459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T10%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b71520037de0d4e3\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T10%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b71520037de0d4e3\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T10%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:068a9c71a085d625@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T110000Z
 DTEND:20261216T115959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T11%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 068a9c71a085d625\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T11%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 068a9c71a085d625\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T11%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a50321c0ccf31cc3@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T111500Z
 DTEND:20261216T115459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T11%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a50321c0ccf31cc3\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T11%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a50321c0ccf31cc3\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T11%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a261ab431efcb74c@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T120000Z
 DTEND:20261216T125959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T12%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a261ab431efcb74c\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T12%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a261ab431efcb74c\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T12%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a9f490408208bb21@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T121500Z
 DTEND:20261216T125459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T12%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a9f490408208bb21\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T12%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a9f490408208bb21\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T12%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c0388b1b3e0554c1@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T130000Z
 DTEND:20261216T135959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T13%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: c0388b1b3e0554c1\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T13%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: c0388b1b3e0554c1\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T13%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:38ad2f855b31792b@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T131500Z
 DTEND:20261216T135459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T13%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 38ad2f855b31792b\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T13%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 38ad2f855b31792b\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T13%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee4ba766199dd8a@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T140000Z
 DTEND:20261216T145959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T14%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 4ee4ba766199dd8a\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T14%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 4ee4ba766199dd8a\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T14%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d7ffcd56107d1815@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T141500Z
 DTEND:20261216T145459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T14%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d7ffcd56107d1815\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T14%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: d7ffcd56107d1815\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T14%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a05faef8f7341cc4@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T150000Z
 DTEND:20261216T155959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T15%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a05faef8f7341cc4\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T15%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: a05faef8f7341cc4\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T15%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:36fb2b5c021929e1@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T151500Z
 DTEND:20261216T155459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T15%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 36fb2b5c021929e1\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T15%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 36fb2b5c021929e1\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T15%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5b345304924d7cce@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T160000Z
 DTEND:20261216T165959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T16%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5b345304924d7cce\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T16%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 5b345304924d7cce\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T16%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c828883e2ea284@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T161500Z
 DTEND:20261216T165459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T16%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b5c828883e2ea284\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T16%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b5c828883e2ea284\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T16%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:6931cf6f7eaaa390@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T171500Z
 DTEND:20261216T175459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T17%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 6931cf6f7eaaa390\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T17%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 6931cf6f7eaaa390\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T17%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1c06f54b689b1bb2@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T191500Z
 DTEND:20261216T195459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-16T19%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 1c06f54b689b1bb2\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-16T19%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 1c06f54b689b1bb2\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUASCT3?activityDate=2026-12-16T19%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4c1708145572ac63@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T200000Z
 DTEND:20261216T205959Z
 SUMMARY:Dearne Valley Leisure Badminton
 LOCATION:Dearne Valley Leisure
-DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T20%3A00%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 4c1708145572ac63\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Court 1\, Court 3\, Court 4\, Court 2\nBooking: https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T20%3A00%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: 4c1708145572ac63\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/DVBD5?activityDate=2026-12-16T20%3A00%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:aa25a8e24a058537@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T201500Z
 DTEND:20261216T205459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T20%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: aa25a8e24a058537\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T20%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: aa25a8e24a058537\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T20%3A15%3A00.000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f0b96c980ffadaf1@dclt-badminton-n8n-poc.local
-DTSTAMP:20261215T072324Z
+DTSTAMP:20261215T080846Z
 DTSTART:20261216T211500Z
 DTEND:20261216T215459Z
 SUMMARY:The Dome Squash
 LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T21%3A15%3A00.000Z\nChecked: 2026-12-15T07:23:17.386414+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: f0b96c980ffadaf1\nNote: API availability only\; final booking/pricing not verified.
+DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T21%3A15%3A00.000Z\nChecked: 2026-12-15T08:08:40.246489+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: f0b96c980ffadaf1\nNote: API availability only\; final booking/pricing not verified.
 URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-16T21%3A15%3A00.000Z
 END:VEVENT
 END:VCALENDAR
