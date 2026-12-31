@@ -5,14 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DCLT Badminton & Squash Availability
 X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:b11be2482a0cfd74@dclt-badminton-n8n-poc.local
-DTSTAMP:20261231T122945Z
-DTSTART:20261231T131500Z
-DTEND:20261231T135459Z
-SUMMARY:The Dome Squash
-LOCATION:The Dome
-DESCRIPTION:Courts: Squash Court 1\, Squash Court 2\, Squash Court 3\nBooking: https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-31T13%3A15%3A00.000Z\nChecked: 2026-12-31T12:29:37.626168+00:00\nManaged by: dclt-badminton-n8n-poc\nSlot key: b11be2482a0cfd74\nNote: API availability only\; final booking/pricing not verified.
-URL:https://dclt.gladstonego.cloud/book/calendar/SQUAS?activityDate=2026-12-31T13%3A15%3A00.000Z
-END:VEVENT
 END:VCALENDAR
